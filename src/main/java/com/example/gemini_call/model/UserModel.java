@@ -15,6 +15,7 @@ import org.springframework.data.mongodb.core.mapping.Document;
 public class UserModel {
     @Id
     private String id;
+
     private String name;
     private int age;
     private String email;

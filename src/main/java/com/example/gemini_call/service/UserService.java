@@ -12,7 +12,7 @@ public class UserService {
         this.repository = repository;
     }
 
-//    create
+    //create
     public UserModel addRequest(UserModel userModel){
         String response="This is the response from Gemini";
         userModel.setResponse(response);
